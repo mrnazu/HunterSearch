@@ -17,3 +17,12 @@
 2023-12-11 01:24:47 - Start Time: 2023-12-04
 2023-12-11 01:24:47 - Queries:
 2023-12-11 01:24:47 - - domain:example.com && ip.country=="US"
+2023-12-11 01:26:00 - Start Time: 2023-12-04
+2023-12-11 01:26:00 - Queries:
+2023-12-11 01:26:00 - - domain:example.com && ip.country=="US"
+2023-12-11 01:26:45 - Start Time: 2023-12-04
+2023-12-11 01:26:45 - Queries:
+2023-12-11 01:26:45 - - domain:example.com && ip.country=="US"
+2023-12-11 01:31:42 - Start Time: 2023-12-04
+2023-12-11 01:31:42 - Queries:
+2023-12-11 01:31:42 - - domain:example.com && ip.country=="US"
